@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Asmaa Elarbaoui | Portfolio</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #ffffff;
+            font-family: Arial, sans-serif;
+            padding: 25px;
+        }
+
+        .website {
+            max-width: 1000px;
+            min-height: 95vh;
+            margin: auto;
+            padding: 25px;
+
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+        }
+
+        /* Header */
+
+        .header {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .header-text {
+            color: #1769AA;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .header-text h1 {
+            font-size: 30px;
+        }
+
+        .header-text h3 {
+            font-size: 18px;
+            font-weight: normal;
+        }
+
+        .header-image {
+            width: 100%;
+            height: 220px;
+            border: 4px solid #1769AA;
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .header-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Main Content */
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            color: #333333;
+            font-size: 17px;
+            line-height: 1.9;
+            text-align: justify;
+        }
+
+        /* Projects Title */
+
+        .projects-title {
+            color: #1769AA;
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Images */
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            height: 240px;
+            border: 4px solid #1769AA;
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .card img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Divider */
+
+        .divider {
+            width: 100%;
+            height: 2px;
+            background-color: #1769AA;
+            margin: 5px 0;
+        }
+
+        /* Documents */
+
+        .documents-title {
+            color: #1769AA;
+            font-size: 23px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .documents {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .document {
+            border: 2px solid #1769AA;
+            border-radius: 12px;
+            padding: 25px 15px;
+            text-align: center;
+            text-decoration: none;
+            color: #1769AA;
+            background-color: #f4f8fc;
+            transition: 0.3s;
+        }
+
+        .document:hover {
+            background-color: #1769AA;
+            color: white;
+        }
+
+        .document h3 {
+            margin-bottom: 10px;
+        }
+
+        .document p {
+            font-size: 14px;
+        }
+
+        /* Footer / Contact (الشريط الأزرق الأفقي الموحد) */
+
+        .footer {
+            width: 100%;
+            background-color: #1769AA;
+            border-radius: 50px;
+            padding: 16px 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 12px rgba(23, 105, 170, 0.25);
+        }
+
+        .footer-title {
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: #ffffff;
+            color: #1769AA;
+            padding: 8px 18px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-btn:hover {
+            background-color: #f4f8fc;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Responsive */
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 10px;
+            }
+
+            .website {
+                padding: 12px;
+                gap: 28px;
+            }
+
+            .header {
+                grid-template-columns: 1fr 1fr;
+                gap: 12px;
+            }
+
+            .header-text h1 {
+                font-size: 21px;
+            }
+
+            .header-text h3 {
+                font-size: 14px;
+            }
+
+            .header-image {
+                height: 150px;
+            }
+
+            .content {
+                font-size: 15px;
+            }
+
+            .cards {
+                gap: 12px;
+            }
+
+            .card {
+                height: 170px;
+            }
+
+            .projects-title,
+            .documents-title {
+                font-size: 21px;
+            }
+
+            .documents {
+                gap: 12px;
+            }
+
+            .document {
+                padding: 18px 8px;
+            }
+
+            .footer {
+                flex-direction: column;
+                gap: 12px;
+                border-radius: 16px;
+                padding: 18px;
+            }
+
+      .footer {
+            color: #318cff;
+            font-size: 16px;
+            text-align: center;
+            margin-top: auto;
+            padding-top: 15px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="website">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <div class="header-text">
+
+                <h1>Asmaa Elarbaoui</h1>
+
+                <h3>
+                    Technicienne spécialisée en génie civil option bâtiment
+                </h3>
+
+            </div>
+
+            <div class="header-image">
+
+                <img src="images/profile.jpg"
+                     alt="Photo de Asmaa Elarbaoui">
+
+            </div>
+
+        </header>
+
+
+        <!-- About Me -->
+
+        <main class="content">
+
+            <p>
+                Je m’appelle Asmaa Elarbaoui.
+Je suis actuellement en deuxième année de formation en tant que Technicienne Spécialisée en Génie Civil, option Bâtiment, à l’ISBTP Errahma de l’OFPPT de Casablanca.
+Il y a quatre mois, j’ai terminé un stage de trois mois sur un chantier de construction de trois immeubles en R+12.
+Durant ce stage, j’ai assisté le chef de chantier dans le suivi des travaux. Je sais lire des plans, réaliser des métrés et effectuer des dessins techniques sur AutoCAD.
+Je suis une personne responsable, sérieuse, motivée et dynamique.
+            </p>
+
+        </main>
+
+
+        <!-- Projects -->
+
+        <section>
+
+            <h2 class="projects-title">
+                Mes Projets et Réalisations
+            </h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <img src="images/project1.jpg" alt="Projet 1">
+                </div>
+
+                <div class="card">
+                    <img src="images/project2.jpg" alt="Projet 2">
+                </div>
+
+                <div class="card">
+                    <img src="images/project3.jpg" alt="Projet 3">
+                </div>
+
+                <div class="card">
+                    <img src="images/project4.jpg" alt="Projet 4">
+                </div>
+
+                <div class="card">
+                    <img src="images/project5.jpg" alt="Projet 5">
+                </div>
+
+                <div class="card">
+                    <img src="images/project6.jpg" alt="Projet 6">
+                </div>
+
+                <div class="card">
+                    <img src="images/project7.jpg" alt="Projet 7">
+                </div>
+
+                <div class="card">
+                    <img src="images/project8.jpg" alt="Projet 8">
+                </div>
+
+                <div class="card">
+                    <img src="images/project9.jpg" alt="Projet 9">
+                </div>
+
+                <div class="card">
+                    <img src="images/project10.jpg" alt="Projet 10">
+                </div>
+
+                <div class="card">
+                    <img src="images/project11.jpg" alt="Projet 11">
+                </div>
+
+                <div class="card">
+                    <img src="images/project12.jpg" alt="Projet 12">
+                </div>
+
+                <div class="card">
+                    <img src="images/project13.jpg" alt="Projet 13">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <div class="divider"></div>
+
+
+        <!-- Documents -->
+
+        <section>
+
+            <h2 class="documents-title">
+                Mes Documents
+            </h2>
+
+            <div class="documents">
+
+                <a href="files/document.pdf"
+                   target="_blank"
+                   class="document">
+
+                    <h3>📄 Document PDF</h3>
+
+                    <p>Attestation de stage</p>
+
+                </a>
+
+                <a href="files/document.xlsx"
+                   download
+                   class="document">
+
+                    <h3>📊 Document Excel</h3>
+
+                    <p>Rapport journalier</p>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <div class="divider"></div>
+
+
+        <!-- Footer / Contact (الشريط الأزرق الأفقي) -->
+
+        <footer class="footer">
+
+            <span class="footer-title">Contactez-moi</span>
+            
+            <div class="contact-buttons">
+
+                <a href="https://wa.me/212XXXXXXXXX" target="_blank" class="contact-btn">
+                    <span>WhatsApp</span>
+                </a>
+
+                <a href="https://instagram.com/your_username" target="_blank" class="contact-btn">
+                    <span>Instagram</span>
+                </a>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>
